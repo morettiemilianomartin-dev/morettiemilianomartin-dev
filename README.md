@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hola, soy Emiliano Moretti
 
-<!--
-**morettiemilianomartin-dev/morettiemilianomartin-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Vendo desde 2011. Con IA mejoré mi forma de vender y armé un flujo replicable, y acá publico lo que se puede reutilizar: skills y plugins de Claude para ventas, y lo que voy armando en mi web.
 
-Here are some ideas to get you started:
+No programo. Todo lo de esta cuenta lo armé con Claude.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Proyectos**
+
+- [claude-sales-skills](https://github.com/morettiemilianomartin-dev/claude-sales-skills): 14 skills de Claude para llevar un proceso comercial completo, en español y en inglés. Se instala como plugin en la app de Claude o en Claude Code.
+
+**Dónde encontrarme**
+
+- Web y blog: [emilianomoretti.com](https://www.emilianomoretti.com)
+- Tutorial paso a paso: [Claude para ventas](https://www.emilianomoretti.com/claude-para-ventas/)
+- LinkedIn: [emiliano-moretti](https://www.linkedin.com/in/emiliano-moretti/)
+- Newsletter: [emilianomoretti.substack.com](https://emilianomoretti.substack.com)
+
+---
+
+*I've been in sales since 2011. I share Claude skills and plugins for sales, built without coding. Most of my writing is in Spanish; the skills are also available in English.*
